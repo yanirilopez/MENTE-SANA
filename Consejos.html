@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salud Mental Ayax</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <!-- Logo a la izquierda -->
+            <a href="index.html" class="logo">
+                <img src="logo2.png" alt="Logo de la empresa">
+            </a>
+           
+            <div class="nombre_empresa">
+                <p>
+                    <span class="nombre-principal">Mente Sana</span>
+                    <span class="nombre-marca">AYAX </span>
+                    <span class="nombre-subtitulo">Salud Mental</span>
+                </p>
+            </div>
+
+            <!-- Enlaces a la derecha -->
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Temas.html">Temas</a></li>
+                <li><a href="test.html">Test<br> Emocional</a></li>
+                <li><a href="Salud_Fisica.html">Salud Física</a></li>
+                <li><a href="Consejos.html" class="activo">Consejos</a></li>
+                <li><a href="Ayuda.php">Ayuda</a></li>
+                <li><a href="sobre.html">¿Quiénes Somos?</a></li>
+
+            </ul>
+
+        </nav>
+    </header>
+    
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="contenido">
+
+            <div class="texto">
+
+                <h1>Consejos para sentirte mejor</h1>
+
+                <h3>
+                    Pequeños hábitos pueden hacer una gran diferencia
+                </h3>
+
+                <br><br>
+
+                <!-- CONSEJO 1 -->
+                <div class="mi-contenedor">
+
+                    <img
+                        class="imagen_numero_mi_contenedor"
+                        src="numero1.png"
+                        alt="Número 1">
+
+                    <div class="texto-recomendacion">
+                        <h5>Organiza tu tiempo</h5>
+                        <p>
+                            Prioriza tus tareas y establece horarios de estudio.
+                        </p>
+                    </div>
+
+                    <img
+                        class="imagen_mi_contenedor"
+                        src="calendario.png"
+                        alt="Calendario">
+
+                </div>
+
+                <br>
+
+                <!-- CONSEJO 2 -->
+                <div class="mi-contenedor">
+
+                    <img
+                        class="imagen_numero_mi_contenedor"
+                        src="numero2.png"
+                        alt="Número 2">
+
+                    <div class="texto-recomendacion">
+                        <h5>Descansa lo suficiente</h5>
+                        <p>
+                            Dormir bien mejora tu concentración y estado de ánimo.
+                        </p>
+                    </div>
+
+                    <img
+                        class="imagen_mi_contenedor"
+                        src="cama.png"
+                        alt="Cama">
+
+                </div>
+
+                <br>
+
+                <!-- CONSEJO 3 -->
+                <div class="mi-contenedor">
+
+                    <img
+                        class="imagen_numero_mi_contenedor"
+                        src="numero3.png"
+                        alt="Número 3">
+
+                    <div class="texto-recomendacion">
+                        <h5>Practica la respiración</h5>
+                        <p>
+                            Tómate unos minutos para respirar profundo y relajarte.
+                        </p>
+                    </div>
+
+                    <img
+                        class="imagen_mi_contenedor"
+                        src="pulmones.png"
+                        alt="Pulmones">
+
+                </div>
+
+                <br>
+
+                <!-- CONSEJO 4 -->
+                <div class="mi-contenedor">
+
+                    <img
+                        class="imagen_numero_mi_contenedor"
+                        src="numero4.png"
+                        alt="Número 4">
+
+                    <div class="texto-recomendacion">
+                        <h5>Habla con alguien de confianza</h5>
+                        <p>
+                            Compartir lo que sientes también te ayuda.
+                        </p>
+                    </div>
+
+                    <img
+                        class="imagen_mi_contenedor"
+                        src="people.png"
+                        alt="Personas conversando">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTÓN PARA ABRIR EL VIDEO -->
+        <div class="ContenedorBoton">
+
+            <button
+                class="Boton_consejos"
+                onclick="abrirVideo()">
+
+                Realizar actividad
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- VENTANA EMERGENTE DEL VIDEO -->
+    <div
+        id="ventanaVideo"
+        class="modal-video"
+        onclick="cerrarAlHacerClickFuera(event)">
+
+        <div class="contenido-video">
+
+            <!-- Botón para cerrar -->
+            <button
+                class="cerrar-video"
+                onclick="cerrarVideo()"
+                aria-label="Cerrar ventana">
+
+                &times;
+
+            </button>
+
+            <h2>Actividad de relajación</h2>
+
+            <p>
+                Tómate unos minutos para relajarte
+                y cuidar tu salud mental.
+            </p>
+
+            <!-- VIDEO LOCAL -->
+            <div class="contenedor-video">
+
+                <video
+                    id="videoActividad"
+                    controls
+                    playsinline
+                    preload="metadata">
+
+                    <source
+                        src="Video-Respiracion.mp4"
+                        type="video/mp4">
+
+                    Tu navegador no puede reproducir este video.
+
+                </video>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    <!-- JAVASCRIPT -->
+    <script>
+
+        // Abrir la ventana y reproducir el video
+        function abrirVideo() {
+
+            const ventana = document.getElementById("ventanaVideo");
+            const video = document.getElementById("videoActividad");
+
+            ventana.style.display = "flex";
+
+            video.currentTime = 0;
+
+            video.play().catch(function(error) {
+                console.log("No se pudo reproducir el video:", error);
+            });
+
+        }
+
+
+        // Cerrar la ventana y detener el video
+        function cerrarVideo() {
+
+            const ventana = document.getElementById("ventanaVideo");
+            const video = document.getElementById("videoActividad");
+
+            ventana.style.display = "none";
+
+            video.pause();
+
+            video.currentTime = 0;
+
+        }
+
+
+        // Cerrar al hacer clic fuera de la ventana
+        function cerrarAlHacerClickFuera(event) {
+
+            if (event.target.id === "ventanaVideo") {
+                cerrarVideo();
+            }
+
+        }
+
+
+        // Cerrar con la tecla Escape
+        document.addEventListener("keydown", function(event) {
+
+            if (event.key === "Escape") {
+                cerrarVideo();
+            }
+
+        });
+
+    </script>
+
+</body>
+
+
+
+<footer>
+    <div class="footer-marca">
+        Mente Sana <span>AYAX · LOMS</span>
+    </div>
+
+    <p class="footer-frase">
+        Cuidar tu mente es parte de tu bienestar.
+    </p>
+
+    <div class="footer-linea"></div>
+
+    <p class="footer-copy">
+        © 2026 Mente Sana AYAX · LOMS
+        · Todos los derechos reservados.
+    </p>
+</footer>
+</html>
