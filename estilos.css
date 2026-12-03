@@ -1,3 +1,37 @@
+/**
+ * Estilos de Mente Sana AYAX
+ *
+ * Hoja de estilos de todo el sitio. La usan index.html, Temas.html,
+ * Salud_Fisica.html, Consejos.html, Ayuda.php, confirmacion.php y las
+ * páginas test.html y sobre.html. Está organizada por secciones, en este
+ * orden:
+ * 1. Estilos generales y barra de navegación (menú y logo).
+ * 2. Página de inicio y página de Temas (tarjetas).
+ * 3. Página de Consejos y ventana emergente del video.
+ * 4. Página de Ayuda (formulario).
+ * 5. Página de Salud Física (calculadora de IMC).
+ * 6. Pie de página y ajustes para tabletas y celulares.
+ * 7. Test emocional.
+ * 8. Página de Quiénes Somos.
+ *
+ * Los ajustes para pantallas pequeñas están en bloques @media, que cambian
+ * el diseño según el ancho de la pantalla.
+ *
+ *
+ * @author  Liz Yaniri Lopez Martinez
+ * @version 1.0
+ *
+ * @param Ninguno, la hoja de estilos no recibe datos
+ * @return Ninguno, solo da formato a las páginas
+ */
+
+/**
+ * Estilos generales
+ *
+ * Quita los márgenes por defecto del navegador y define el fondo,
+ * el tipo de letra y el tamaño de los títulos (h1 a h5) y párrafos.
+ */
+
 /* Eliminar márgenes predeterminados */
 * {
     margin: 0;
