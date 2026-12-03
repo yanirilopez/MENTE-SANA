@@ -1,5 +1,17 @@
-
 <!DOCTYPE html>
+<!--
+    Página de Temas (Mente Sana AYAX)
+
+    Muestra cuatro tarjetas con los temas de salud mental que se tratan en
+    el sitio: estrés escolar, ansiedad, autoestima y manejo de emociones.
+    Cada tarjeta tiene una imagen, una descripción y un botón "Leer más"
+    que lleva a un artículo externo.
+
+    Usa la hoja de estilos estilos.css.
+
+    @author  Liz Yaniri Lopez Martinez
+    @version 1.0
+-->
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -10,6 +22,11 @@
 
 <body>
 
+    <!--
+        Encabezado
+        Barra de navegación con el logo, el nombre de la empresa y el menú.
+        La página actual se marca con la clase "activo".
+    -->
     <header>
         <nav class="navbar">
 
@@ -17,7 +34,7 @@
             <a href="index.html" class="logo">
                 <img src="logo2.png" alt="Logo de la empresa">
             </a>
-           
+
             <div class="nombre_empresa">
                 <p>
                     <span class="nombre-principal">Mente Sana</span>
@@ -35,100 +52,118 @@
                 <li><a href="Consejos.html" >Consejos</a></li>
                 <li><a href="Ayuda.php">Ayuda</a></li>
                 <li><a href="sobre.html">¿Quiénes Somos?</a></li>
-
             </ul>
 
         </nav>
     </header>
-    
 
-   
-<main>
-  
+    <!--
+        Contenido principal
+        Título de la página y las tarjetas de los temas.
+    -->
+    <main>
 
-    <section class="contenido">
-        <div class="texto">
-              <h1>Temas de salud mental</h1>
-    <h3>
-        Conoce más sobre los temas que pueden afectar
-        tu bienestar emocional<br> y aprende cómo manejarlos.
-    </h3><br><br>
-          
-<div class="contenedor-temas">
+        <section class="contenido">
+            <div class="texto">
+                <h1>Temas de salud mental</h1>
+                <h3>
+                    Conoce más sobre los temas que pueden afectar
+                    tu bienestar emocional<br> y aprende cómo manejarlos.
+                </h3><br><br>
 
-    <section class="tarjeta-temas">
-        <img src="estres_Escolar.png" class="card_imagen" alt="Estrés escolar">
+                <div class="contenedor-temas">
 
-        <div class="card-body">
-            <h4 class="card-title">Estrés Escolar</h4>
-            <p class="card-text">
-                El estrés escolar es una condición común que afecta a muchos estudiantes. Aprende cómo manejarlo de manera efectiva.
-            </p>
-            <a href="https://www.psicologiamadrid.es/estres-escola-causas-consecuencias-soluciones-estudiantes-familias/" class="btn_card">Leer más</a><br><br>
-        </div>
-    </section>
+                    <!-- Tarjeta 1: Estrés escolar -->
+                    <section class="tarjeta-temas">
+                        <img
+                            src="estres_Escolar.png"
+                            class="card_imagen"
+                            alt="Estrés escolar">
 
-    <section class="tarjeta-temas">
-        <img src="ansiedad.png" class="card_imagen" alt="Ansiedad">
+                        <div class="card-body">
+                            <h4 class="card-title">Estrés Escolar</h4>
+                            <p class="card-text">
+                                El estrés escolar es una condición común que
+                                afecta a muchos estudiantes. Aprende cómo
+                                manejarlo de manera efectiva.
+                            </p>
+                            <a
+                                href="https://www.psicologiamadrid.es/estres-escola-causas-consecuencias-soluciones-estudiantes-familias/"
+                                class="btn_card">Leer más</a><br><br>
+                        </div>
+                    </section>
 
-        <div class="card-body">
-            <h4 class="card-title">Ansiedad</h4>
-            <p class="card-text">
-                La ansiedad es un trastorno mental común que puede afectar a personas de todas las edades. Aprende cómo manejarla de manera efectiva.
-            </p>
-            <a href="https://childmind.org/es/articulo/de-que-manera-la-ansiedad-afecta-a-los-adolescentes/" class="btn_card">Leer más</a><br><br>
-        </div>
-    </section>
+                    <!-- Tarjeta 2: Ansiedad -->
+                    <section class="tarjeta-temas">
+                        <img
+                            src="ansiedad.png"
+                            class="card_imagen"
+                            alt="Ansiedad">
 
-    <section class="tarjeta-temas">
-        <img src="autoestima.png" class="card_imagen" alt="Autoestima">
+                        <div class="card-body">
+                            <h4 class="card-title">Ansiedad</h4>
+                            <p class="card-text">
+                                La ansiedad es un trastorno mental común que
+                                puede afectar a personas de todas las edades.
+                                Aprende cómo manejarla de manera efectiva.
+                            </p>
+                            <a
+                                href="https://childmind.org/es/articulo/de-que-manera-la-ansiedad-afecta-a-los-adolescentes/"
+                                class="btn_card">Leer más</a><br><br>
+                        </div>
+                    </section>
 
-        <div class="card-body">
-            <h4 class="card-title">Autoestima</h4>
-            <p class="card-text">
-                La autoestima es una parte importante de la salud mental. Aprende cómo mejorar tu autoestima y sentirte mejor contigo mismo.
-            </p>
-            <a href="https://www.salutmentalcv.org/importancia-autoestima-adolescencia-analisis-estrategias-intervencion/" class="btn_card">Leer más</a><br><br>
-        </div>
-    </section>
+                    <!-- Tarjeta 3: Autoestima -->
+                    <section class="tarjeta-temas">
+                        <img
+                            src="autoestima.png"
+                            class="card_imagen"
+                            alt="Autoestima">
 
-        <section class="tarjeta-temas">
-        <img src="manejo_de_emociones.png" class="card_imagen" alt="Manejo de emociones">
+                        <div class="card-body">
+                            <h4 class="card-title">Autoestima</h4>
+                            <p class="card-text">
+                                La autoestima es una parte importante de la
+                                salud mental. Aprende cómo mejorar tu
+                                autoestima y sentirte mejor contigo mismo.
+                            </p>
+                            <a
+                                href="https://www.salutmentalcv.org/importancia-autoestima-adolescencia-analisis-estrategias-intervencion/"
+                                class="btn_card">Leer más</a><br><br>
+                        </div>
+                    </section>
 
-        <div class="card-body">
-            <h4 class="card-title">Manejo de emociones</h4>
-            <p class="card-text">
-                Aprende técnicas efectivas para manejar tus emociones y mantener un equilibrio emocional saludable.
-            </p><br>
-            <a href="https://linaresnevadopsicologos.com/como-manejar-emociones-fuertes-en-adolescentes/" class="btn_card">Leer más</a>
-        </div>
-    </section>
+                    <!-- Tarjeta 4: Manejo de emociones -->
+                    <section class="tarjeta-temas">
+                        <img
+                            src="manejo_de_emociones.png"
+                            class="card_imagen"
+                            alt="Manejo de emociones">
 
+                        <div class="card-body">
+                            <h4 class="card-title">Manejo de emociones</h4>
+                            <p class="card-text">
+                                Aprende técnicas efectivas para manejar tus
+                                emociones y mantener un equilibrio emocional
+                                saludable.
+                            </p><br>
+                            <a
+                                href="https://linaresnevadopsicologos.com/como-manejar-emociones-fuertes-en-adolescentes/"
+                                class="btn_card">Leer más</a>
+                        </div>
+                    </section>
 
-</div>
+                </div>
 
-</div>
+            </div>
 
+        </section>
 
-
-       
-    
-    </section>
-
-   
-    
-</main>
-
-
-    
-        
-  
-
+    </main>
 
 </body>
 
-
-
+<!-- Pie de página -->
 <footer>
     <div class="footer-marca">
         Mente Sana <span>AYAX · LOMS</span>
