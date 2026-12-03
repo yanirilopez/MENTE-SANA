@@ -318,6 +318,8 @@ config.local.php
 
 Es la página de inicio, con el menú, una explicación de qué es la salud mental
 y el botón "Conocer Temas":
+<img width="1344" height="636" alt="image" src="https://github.com/user-attachments/assets/4b54cb07-6498-4a58-bce1-03897d2eb200" />
+
 
 ```html
 <!DOCTYPE html>
@@ -443,11 +445,13 @@ y el botón "Conocer Temas":
 ### Temas.html
 
 Muestra las tarjetas con los cuatro temas y un botón "Leer más" en cada una:
+<img width="1342" height="635" alt="image" src="https://github.com/user-attachments/assets/61ffa8e0-f568-4e79-993f-bbb092ca692a" />
 
 
 ### Salud_Fisica.html
 
 Tiene la información de salud física y los campos de la calculadora de IMC:
+<img width="1320" height="627" alt="image" src="https://github.com/user-attachments/assets/269642bd-526b-49f8-85bc-1cac0e1a878b" />
 
 ```html
 <!DOCTYPE html>
@@ -723,6 +727,7 @@ Tiene la información de salud física y los campos de la calculadora de IMC:
 </body>
 </html>
 ```
+<img width="787" height="620" alt="image" src="https://github.com/user-attachments/assets/9d50ecc0-8dcc-476f-89ec-9164931b44c3" />
 
 ### calculadora.js
 
