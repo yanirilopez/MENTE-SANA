@@ -1,5 +1,16 @@
-
 <!DOCTYPE html>
+<!--
+    Página de inicio (Mente Sana AYAX)
+
+    Es la pagina principal de la pagina. Muestra el encabezado con el menú de
+    navegación, una breve explicación de qué es la salud mental con una
+    imagen, el botón "Conocer Temas" y el pie de página.
+
+    se une con la hoja de estilos estilos.css.
+
+    @author  Liz Yaniri Lopez Martinez
+    @version 1.0
+-->
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -10,6 +21,11 @@
 
 <body>
 
+    <!--
+        Encabezado
+        Barra de navegación con el logo, el nombre de la empresa y el menú.
+        La página actual se marca con la clase "activo".
+    -->
     <header>
         <nav class="navbar">
 
@@ -17,7 +33,7 @@
             <a href="index.html" class="logo">
                 <img src="logo2.png" alt="Logo de la empresa">
             </a>
-           
+
             <div class="nombre_empresa">
                 <p>
                     <span class="nombre-principal">Mente Sana</span>
@@ -35,74 +51,68 @@
                 <li><a href="Consejos.html">Consejos</a></li>
                 <li><a href="Ayuda.php">Ayuda</a></li>
                 <li><a href="sobre.html">¿Quiénes Somos?</a></li>
-
             </ul>
 
         </nav>
     </header>
 
-   
-<main>
-  
+    <!--
+        Contenido principal
+        Texto de bienvenida a la izquierda, imagen a la derecha y el botón
+        que lleva a la página de Temas.
+    -->
+    <main>
 
-    <section class="contenido">
-        <div class="texto">
-              <h1>Cuida tu mente</h1>
-    <h3>
-        Bienvenido a Mente Sana Ayax<br>
-        Tu bienestar emocional también importa.
-    </h3><br><br>
-            <h2>¿Qué es la salud mental?</h2>
+        <section class="contenido">
+            <div class="texto">
+                <h1>Cuida tu mente</h1>
+                <h3>
+                    Bienvenido a Mente Sana Ayax<br>
+                    Tu bienestar emocional también importa.
+                </h3><br><br>
 
-            <p>
-                La salud mental es un estado de bienestar en el que una
-                persona puede hacer frente a las demandas de la vida diaria,
-                trabajar de manera productiva y contribuir a su comunidad.
-                Implica el equilibrio emocional, la capacidad de manejar
-                el estrés, mantener relaciones saludables y tomar
-                decisiones informadas.
-            </p>
+                <h2>¿Qué es la salud mental?</h2>
+
+                <p>
+                    La salud mental es un estado de bienestar en el que una
+                    persona puede hacer frente a las demandas de la vida diaria,
+                    trabajar de manera productiva y contribuir a su comunidad.
+                    Implica el equilibrio emocional, la capacidad de manejar
+                    el estrés, mantener relaciones saludables y tomar
+                    decisiones informadas.
+                </p>
+            </div>
+
+            <img src="imagen_principal.png" alt="Imagen de salud mental">
+        </section>
+
+        <div class="contenedor-boton">
+            <button
+                class="boton"
+                onclick="window.location.href='Temas.html'">
+                Conocer Temas
+            </button><br><br>
         </div>
 
-        <img src="imagen_principal.png" alt="Imagen de salud mental">
-        
-    
-    </section>
+    </main>
 
-    <div class="contenedor-boton">
-       
-        <button class="boton" onclick="window.location.href='Temas.html'">Conocer Temas</button><br><br>
-    
-    </div>
-    
-</main>
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-marca">
+            Mente Sana <span>AYAX · LOMS</span>
+        </div>
 
+        <p class="footer-frase">
+            Cuidar tu mente es parte de tu bienestar.
+        </p>
 
-    
-        
-  
+        <div class="footer-linea"></div>
 
-
-
-
-<footer>
-    <div class="footer-marca">
-        Mente Sana <span>AYAX · LOMS</span>
-    </div>
-
-    <p class="footer-frase">
-        Cuidar tu mente es parte de tu bienestar.
-    </p>
-
-    <div class="footer-linea"></div>
-
-    <p class="footer-copy">
-        © 2026 Mente Sana AYAX · LOMS
-        · Todos los derechos reservados.
-    </p>
-</footer>
-
-
+        <p class="footer-copy">
+            © 2026 Mente Sana AYAX · LOMS
+            · Todos los derechos reservados.
+        </p>
+    </footer>
 
 </body>
 </html>
