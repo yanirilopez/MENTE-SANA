@@ -1,5 +1,18 @@
-
 <!DOCTYPE html>
+<!--
+    Página de Consejos (Mente Sana AYAX)
+
+    Muestra cuatro consejos para sentirse mejor (organizar el tiempo,
+    descansar, respirar y hablar con alguien de confianza), cada uno con su
+    número y su imagen. El botón "Realizar actividad" abre una ventana
+    emergente con un video de respiración.
+
+    Las funciones de JavaScript que abren y cierran el video están al final
+    de este mismo archivo. Los estilos están en estilos.css.
+
+    @author  Liz Yaniri Lopez Martinez
+    @version 1.0
+-->
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -10,6 +23,11 @@
 
 <body>
 
+    <!--
+        Encabezado
+        Barra de navegación con el logo, el nombre de la empresa y el menú.
+        La página actual se marca con la clase "activo".
+    -->
     <header>
         <nav class="navbar">
 
@@ -17,7 +35,7 @@
             <a href="index.html" class="logo">
                 <img src="logo2.png" alt="Logo de la empresa">
             </a>
-           
+
             <div class="nombre_empresa">
                 <p>
                     <span class="nombre-principal">Mente Sana</span>
@@ -35,12 +53,10 @@
                 <li><a href="Consejos.html" class="activo">Consejos</a></li>
                 <li><a href="Ayuda.php">Ayuda</a></li>
                 <li><a href="sobre.html">¿Quiénes Somos?</a></li>
-
             </ul>
 
         </nav>
     </header>
-    
 
     <!-- CONTENIDO PRINCIPAL -->
     <main>
@@ -92,7 +108,8 @@
                     <div class="texto-recomendacion">
                         <h5>Descansa lo suficiente</h5>
                         <p>
-                            Dormir bien mejora tu concentración y estado de ánimo.
+                            Dormir bien mejora tu concentración y estado de
+                            ánimo.
                         </p>
                     </div>
 
@@ -116,7 +133,8 @@
                     <div class="texto-recomendacion">
                         <h5>Practica la respiración</h5>
                         <p>
-                            Tómate unos minutos para respirar profundo y relajarte.
+                            Tómate unos minutos para respirar profundo y
+                            relajarte.
                         </p>
                     </div>
 
@@ -155,7 +173,6 @@
 
         </section>
 
-
         <!-- BOTÓN PARA ABRIR EL VIDEO -->
         <div class="ContenedorBoton">
 
@@ -170,7 +187,6 @@
         </div>
 
     </main>
-
 
     <!-- VENTANA EMERGENTE DEL VIDEO -->
     <div
@@ -220,12 +236,17 @@
 
     </div>
 
-
-
-
     <!-- JAVASCRIPT -->
     <script>
 
+        /**
+         * Abre la ventana emergente y reproduce el video desde el inicio.
+         * ventana es el contenedor de la ventana y video es el elemento de
+         * video. Si el navegador no deja reproducir, se muestra el error en
+         * la consola.
+         *
+         * @return void No devuelve ningún valor
+         */
         // Abrir la ventana y reproducir el video
         function abrirVideo() {
 
@@ -242,7 +263,13 @@
 
         }
 
-
+        /**
+         * Cierra la ventana emergente, detiene el video y lo regresa al
+         * inicio. ventana es el contenedor de la ventana y video es el
+         * elemento de video.
+         *
+         * @return void No devuelve ningún valor
+         */
         // Cerrar la ventana y detener el video
         function cerrarVideo() {
 
@@ -257,7 +284,13 @@
 
         }
 
-
+        /**
+         * Cierra la ventana solo si el usuario hizo clic en el fondo
+         * oscuro y no dentro del contenido de la ventana.
+         *
+         * @param {Event} event Evento de clic sobre la ventana
+         * @return void No devuelve ningún valor
+         */
         // Cerrar al hacer clic fuera de la ventana
         function cerrarAlHacerClickFuera(event) {
 
@@ -267,7 +300,12 @@
 
         }
 
-
+        /**
+         * Cierra la ventana cuando el usuario presiona la tecla Escape.
+         *
+         * @param {KeyboardEvent} event Evento de teclado
+         * @return void No devuelve ningún valor
+         */
         // Cerrar con la tecla Escape
         document.addEventListener("keydown", function(event) {
 
@@ -281,8 +319,7 @@
 
 </body>
 
-
-
+<!-- Pie de página -->
 <footer>
     <div class="footer-marca">
         Mente Sana <span>AYAX · LOMS</span>
