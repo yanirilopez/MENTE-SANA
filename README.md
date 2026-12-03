@@ -732,6 +732,7 @@ Tiene la información de salud física y los campos de la calculadora de IMC:
 ### calculadora.js
 
 Calcula el IMC con el peso y la estatura, muestra la categoría y un consejo:
+<img width="1324" height="624" alt="image" src="https://github.com/user-attachments/assets/c5bd9ef9-5068-45f5-9519-6a24ed2fee97" />
 
 ```javascript
 /**
@@ -830,6 +831,8 @@ function calculaIMC() {
     alert("Consejo de salud\n\n" + consejo);
 }
 ```
+<img width="1336" height="601" alt="image" src="https://github.com/user-attachments/assets/f20a87b8-eb4b-448f-8eaf-850e96e799b6" />
+
 
 ### Consejos.html
 
