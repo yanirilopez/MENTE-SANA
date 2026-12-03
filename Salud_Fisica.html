@@ -1,5 +1,18 @@
-
 <!DOCTYPE html>
+<!--
+    Página de Salud Física (Mente Sana AYAX)
+
+    Tiene dos columnas. A la izquierda hay información y recomendaciones
+    básicas para cuidar el cuerpo. A la derecha está la calculadora del
+    Índice de Masa Corporal (IMC): el usuario escribe su peso y su estatura,
+    presiona "Calcular IMC" y el resultado aparece en la misma página.
+
+    El cálculo lo hace el archivo calculadora.js y los estilos están en
+    estilos.css.
+
+    @author  Liz Yaniri Lopez Martinez
+    @version 1.0
+-->
 <html lang="es">
 <head>
     <meta charset="UTF-8">
@@ -10,6 +23,11 @@
 
 <body>
 
+    <!--
+        Encabezado
+        Barra de navegación con el logo, el nombre de la empresa y el menú.
+        La página actual se marca con la clase "activo".
+    -->
     <header>
         <nav class="navbar">
 
@@ -17,7 +35,7 @@
             <a href="index.html" class="logo">
                 <img src="logo2.png" alt="Logo de la empresa">
             </a>
-           
+
             <div class="nombre_empresa">
                 <p>
                     <span class="nombre-principal">Mente Sana</span>
@@ -31,20 +49,25 @@
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="Temas.html">Temas</a></li>
                 <li><a href="test.html">Test<br> Emocional</a></li>
-                <li><a href="Salud_Fisica.html" class="activo">Salud Física</a></li>
+                <li>
+                    <a href="Salud_Fisica.html" class="activo">Salud Física</a>
+                </li>
                 <li><a href="Consejos.html" >Consejos</a></li>
                 <li><a href="Ayuda.php">Ayuda</a></li>
                 <li><a href="sobre.html">¿Quiénes Somos?</a></li>
-
             </ul>
 
         </nav>
     </header>
-    
 
     <main>
         <section class="informacion-fisica">
 
+            <!--
+                Columna izquierda
+                Título de la página, información, recomendaciones básicas y
+                el mensaje de "Pequeños hábitos, grandes cambios".
+            -->
             <div class="contenido-izquierdo">
 
                 <div class="encabezado-fisica">
@@ -53,8 +76,10 @@
                     <h3>Tu cuerpo también necesita cuidado.</h3>
 
                     <p>
-                        Estar bien con tu físico es estar bien con tu mente. Cuídalo.
-                        Aquí puedes encontrar información útil y calcular tu IMC.
+                        Estar bien con tu físico es estar bien con tu mente.
+                        Cuídalo.
+                        Aquí puedes encontrar información útil y calcular
+                        tu IMC.
                     </p>
                 </div>
 
@@ -65,13 +90,20 @@
                 <div class="informacion-fisica-abajo">
 
                     <div class="contenedor-imagen-fisica">
-                        <img src="salud_fisica.png" alt="Imagen principal de Salud Física" class="img-principal-fisica">
+                        <img
+                            src="salud_fisica.png"
+                            alt="Imagen principal de Salud Física"
+                            class="img-principal-fisica">
                     </div>
 
                     <div class="informacion-fisica-texto">
                         <h2> ¿Por qué es importante?</h2>
 
-                        <p>Mantener una buena salud te da más energía, mejora tu concentración y te ayuda rendir mejor en la escuela.</p>
+                        <p>
+                            Mantener una buena salud te da más energía,
+                            mejora tu concentración y te ayuda rendir mejor
+                            en la escuela.
+                        </p>
                         <br>
 
                         <h2>Recomendaciones Básicas</h2>
@@ -82,23 +114,36 @@
                         <h4>✓ </h4><h3>Mantente hidratado.</h3><br>
                         <h4>✓ </h4><h3>Evita el alcohol y el tabaco.</h3>
 
-                    <div class="pequenos-habitos">
-                        <div class="manzana-imagen">
-                            <img class="img-peso" src="imagen-manzana.png" alt="Imagen del peso">
-                        </div>
+                        <div class="pequenos-habitos">
+                            <div class="manzana-imagen">
+                                <img
+                                    class="img-peso"
+                                    src="imagen-manzana.png"
+                                    alt="Imagen del peso">
+                            </div>
 
-                        <div class="fila-peso">
-                            <strong>¡Pequeños hábitos, grandes cambios!</strong>
-<p>Tu salud física también es parte de tu bienestar.</p>
+                            <div class="fila-peso">
+                                <strong>
+                                    ¡Pequeños hábitos, grandes cambios!
+                                </strong>
+                                <p>
+                                    Tu salud física también es parte de tu
+                                    bienestar.
+                                </p>
+                            </div>
                         </div>
                     </div>
-                    </div>
-                    </div>
-
                 </div>
 
             </div>
 
+        </div>
+
+            <!--
+                Columna derecha
+                Calculadora de IMC: campos de peso y estatura, botón para
+                calcular, resultado y tabla con los rangos del IMC.
+            -->
             <div class="columna-derecha">
 
                 <div class="calculadora-imc-titulo">
@@ -106,62 +151,99 @@
                 </div>
 
                 <div class="calculadora-imc">
-                    
-                    <h3> El Índice de Masa Corporal (IMC) 
-                        te ayuda a saber si tu peso está 
-                        en un rango saludable según tu estatura.</h3>
 
+                    <h3>
+                        El Índice de Masa Corporal (IMC)
+                        te ayuda a saber si tu peso está
+                        en un rango saludable según tu estatura.
+                    </h3>
+
+                    <!-- Campo del peso en kilogramos -->
                     <div class="peso">
                         <div class="peso-imagen">
-                            <img class="img-peso" src="imagen-peso.png" alt="Imagen del peso">
+                            <img
+                                class="img-peso"
+                                src="imagen-peso.png"
+                                alt="Imagen del peso">
                         </div>
 
                         <div class="fila-peso">
                             <label for="peso">Peso (kg)</label><br>
-                            <input type="number" id="peso" name="Peso" min="0" step="0.1" max="150" placeholder="Ej. 65" required> <br>
+                            <input
+                                type="number"
+                                id="peso"
+                                name="Peso"
+                                min="0"
+                                step="0.1"
+                                max="150"
+                                placeholder="Ej. 65"
+                                required> <br>
                         </div>
                     </div>
 
+                    <!-- Campo de la estatura en metros -->
                     <div class="estatura">
                         <div class="peso-imagen">
-                            <img class="img-peso" src="estatura-imagen.png" alt="Imagen del peso">
+                            <img
+                                class="img-peso"
+                                src="estatura-imagen.png"
+                                alt="Imagen del peso">
                         </div>
 
                         <div class="fila-peso">
                             <label for="estatura">Estatura (m)</label><br>
-                            <input type="number" id="estatura" name="Estatura" min="0" step="0.01" max="2.10" placeholder="Ej. 1.70" required> <br>
+                            <input
+                                type="number"
+                                id="estatura"
+                                name="Estatura"
+                                min="0"
+                                step="0.01"
+                                max="2.10"
+                                placeholder="Ej. 1.70"
+                                required> <br>
                         </div>
                     </div>
-                    
-                    <!-- Botón corregido llamando a la función y carga externa del script -->
-                    <button class="btn-calcular-imc" onclick="calculaIMC()">Calcular IMC</button>
+
+                    <!--
+                        Botón corregido llamando a la función y carga
+                        externa del script
+                    -->
+                    <button
+                        class="btn-calcular-imc"
+                        onclick="calculaIMC()">
+                        Calcular IMC
+                    </button>
                     <script src="calculadora.js"></script>
-                  
-                    
-<div class="imc-resultado">
 
-    <div class="peso-imagen">
-        <img class="img-peso"
-             src="imc-resultado-imagen.png"
-             alt="Imagen del resultado">
-    </div>
+                    <!-- Resultado del cálculo (lo escribe calculadora.js) -->
+                    <div class="imc-resultado">
 
-    <div class="fila-peso">
-        <p id="resultado-texto">
-            Tu resultado aparecerá aquí
-        </p>
-    </div>
+                        <div class="peso-imagen">
+                            <img
+                                class="img-peso"
+                                src="imc-resultado-imagen.png"
+                                alt="Imagen del resultado">
+                        </div>
 
-</div>
+                        <div class="fila-peso">
+                            <p id="resultado-texto">
+                                Tu resultado aparecerá aquí
+                            </p>
+                        </div>
 
-                    
+                    </div>
+
                     <br>
-                    
+
+                    <!-- Imagen con los rangos de las categorías del IMC -->
                     <div class="rangos">
                         <label>Rangos de IMC</label>
                     </div>
                     <div class="contenedor-rangos-imagen">
-                        <img src="Leyenda de categorías del IMC.png" alt="Rangos IMC" class="rangos-img">
+                        <img
+                            src="Leyenda de categorías del IMC.png"
+                            alt="Rangos IMC"
+                            class="rangos-img">
                     </div>
                 </div>
 
@@ -169,23 +251,22 @@
         </section>
     </main>
 
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-marca">
+            Mente Sana <span>AYAX · LOMS</span>
+        </div>
 
+        <p class="footer-frase">
+            Cuidar tu mente es parte de tu bienestar.
+        </p>
 
-<footer>
-    <div class="footer-marca">
-        Mente Sana <span>AYAX · LOMS</span>
-    </div>
+        <div class="footer-linea"></div>
 
-    <p class="footer-frase">
-        Cuidar tu mente es parte de tu bienestar.
-    </p>
-
-    <div class="footer-linea"></div>
-
-    <p class="footer-copy">
-        © 2026 Mente Sana AYAX · LOMS
-        · Todos los derechos reservados.
-    </p>
-</footer>
+        <p class="footer-copy">
+            © 2026 Mente Sana AYAX · LOMS
+            · Todos los derechos reservados.
+        </p>
+    </footer>
 </body>
 </html>
