@@ -14,6 +14,8 @@ administrador y otro de confirmación para el estudiante.
 
 Lo hice con HTML, CSS, JavaScript, PHP y MySQL, y para enviar los correos usé
 la librería PHPMailer.
+<img src="<img width="1344" height="636" alt="image" src="https://github.com/user-attachments/assets/08d2f56e-a6db-4224-a30d-bd68aa449af5" />
+" width="600" alt="Pantalla principal">
 
 ## Herramientas que usé
 
