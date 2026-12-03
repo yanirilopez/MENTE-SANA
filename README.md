@@ -752,6 +752,7 @@ archivo:
 
 Es la página con el formulario para pedir ayuda. Genera un código de seguridad
 (token CSRF) que viaja con el formulario:
+<img width="1293" height="585" alt="image" src="https://github.com/user-attachments/assets/8914e90d-d503-4f74-b26c-2f0a3afd0618" />
 
 
 ### procesar_formulario.php
